@@ -1,0 +1,37 @@
+export type District = { id: string; name: string; lat: number; lng: number; population: number; riskIndex: number };
+
+export const DISTRICTS: District[] = [
+  { id: "BLR-U", name: "Bengaluru Urban", lat: 12.9716, lng: 77.5946, population: 9600000, riskIndex: 82 },
+  { id: "BLR-R", name: "Bengaluru Rural", lat: 13.226, lng: 77.575, population: 990000, riskIndex: 54 },
+  { id: "MYS", name: "Mysuru", lat: 12.2958, lng: 76.6394, population: 3000000, riskIndex: 61 },
+  { id: "MNG", name: "Dakshina Kannada", lat: 12.8703, lng: 74.8806, population: 2100000, riskIndex: 48 },
+  { id: "HUB", name: "Dharwad", lat: 15.4589, lng: 75.0078, population: 1850000, riskIndex: 57 },
+  { id: "BGV", name: "Belagavi", lat: 15.8497, lng: 74.4977, population: 4780000, riskIndex: 63 },
+  { id: "KLB", name: "Kalaburagi", lat: 17.3297, lng: 76.8343, population: 2560000, riskIndex: 68 },
+  { id: "TMK", name: "Tumakuru", lat: 13.3379, lng: 77.1173, population: 2680000, riskIndex: 45 },
+  { id: "SHM", name: "Shivamogga", lat: 13.9299, lng: 75.5681, population: 1750000, riskIndex: 41 },
+  { id: "DVG", name: "Davanagere", lat: 14.4644, lng: 75.9218, population: 1950000, riskIndex: 52 },
+  { id: "BLI", name: "Ballari", lat: 15.1394, lng: 76.9214, population: 2450000, riskIndex: 59 },
+  { id: "VJP", name: "Vijayapura", lat: 16.8302, lng: 75.71, population: 2170000, riskIndex: 50 },
+  { id: "RCR", name: "Raichur", lat: 16.2076, lng: 77.3463, population: 1930000, riskIndex: 56 },
+  { id: "MND", name: "Mandya", lat: 12.5218, lng: 76.8951, population: 1810000, riskIndex: 38 },
+  { id: "HSN", name: "Hassan", lat: 13.0072, lng: 76.0961, population: 1780000, riskIndex: 39 },
+  { id: "UDP", name: "Udupi", lat: 13.3409, lng: 74.7421, population: 1180000, riskIndex: 33 },
+  { id: "CKM", name: "Chikkamagaluru", lat: 13.3161, lng: 75.7720, population: 1140000, riskIndex: 36 },
+  { id: "KDG", name: "Kodagu", lat: 12.3375, lng: 75.8069, population: 554000, riskIndex: 30 },
+  { id: "CHM", name: "Chamarajanagar", lat: 11.9236, lng: 76.9456, population: 1020000, riskIndex: 44 },
+  { id: "GDG", name: "Gadag", lat: 15.4315, lng: 75.6355, population: 1065000, riskIndex: 47 },
+  { id: "HVR", name: "Haveri", lat: 14.7935, lng: 75.4033, population: 1600000, riskIndex: 42 },
+  { id: "UKN", name: "Uttara Kannada", lat: 14.7935, lng: 74.686, population: 1440000, riskIndex: 40 },
+  { id: "BID", name: "Bidar", lat: 17.9133, lng: 77.5301, population: 1700000, riskIndex: 55 },
+  { id: "YDG", name: "Yadgir", lat: 16.7691, lng: 77.1379, population: 1170000, riskIndex: 49 },
+  { id: "KPP", name: "Koppal", lat: 15.3547, lng: 76.1546, population: 1390000, riskIndex: 46 },
+  { id: "CBP", name: "Chikkaballapur", lat: 13.4355, lng: 77.7311, population: 1260000, riskIndex: 43 },
+  { id: "KLR", name: "Kolar", lat: 13.1361, lng: 78.1296, population: 1540000, riskIndex: 44 },
+  { id: "RMN", name: "Ramanagara", lat: 12.7159, lng: 77.2811, population: 1080000, riskIndex: 40 },
+  { id: "CTD", name: "Chitradurga", lat: 14.2251, lng: 76.398, population: 1660000, riskIndex: 41 },
+  { id: "BGK", name: "Bagalkot", lat: 16.1691, lng: 75.6615, population: 1890000, riskIndex: 46 },
+  { id: "VNR", name: "Vijayanagara", lat: 15.2919, lng: 76.4577, population: 1400000, riskIndex: 51 },
+];
+
+export const DISTRICT_MAP: Record<string, District> = Object.fromEntries(DISTRICTS.map((d) => [d.id, d]));
